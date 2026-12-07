@@ -1,0 +1,1722 @@
+# Copyright (C) 2026 Nauman Anwar
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: NSOL Margin Ledger for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nsol-margin-ledger-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-02T04:09:57+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nsol-margin-ledger-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: nsol-margin-ledger-for-woocommerce.php
+#: includes/Core/Hooks.php:421
+#: includes/Core/Hooks.php:436
+msgid "NSOL Margin Ledger for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: nsol-margin-ledger-for-woocommerce.php
+msgid "https://wordpress.org/plugins/nsol-margin-ledger-for-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: nsol-margin-ledger-for-woocommerce.php
+msgid "See real profit, not just revenue: product costs, expenses, payment fees and refunds turned into a clear profit & loss, product margins, customer value and stock insights."
+msgstr ""
+
+#. Author of the plugin
+#: nsol-margin-ledger-for-woocommerce.php
+msgid "Nauman Anwar"
+msgstr ""
+
+#. Author URI of the plugin
+#: nsol-margin-ledger-for-woocommerce.php
+msgid "https://profiles.wordpress.org/naumananwar/"
+msgstr ""
+
+#: includes/Admin/Actions.php:51
+msgid "Costs saved. Past orders are being recalculated in the background."
+msgstr ""
+
+#: includes/Admin/Actions.php:52
+msgid "No cost changes to save."
+msgstr ""
+
+#: includes/Admin/Actions.php:53
+msgid "Some costs could not be saved. Check that the values are numbers of 0 or more."
+msgstr ""
+
+#: includes/Admin/Actions.php:54
+msgid "Expense added."
+msgstr ""
+
+#: includes/Admin/Actions.php:55
+msgid "Enter an amount greater than 0, a category and a valid date."
+msgstr ""
+
+#: includes/Admin/Actions.php:56
+msgid "Expense deleted."
+msgstr ""
+
+#: includes/Admin/Actions.php:57
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Admin/Actions.php:58
+msgid "Profit settings saved. All orders are being recalculated in the background with the new rules."
+msgstr ""
+
+#: includes/Admin/Actions.php:59
+msgid "Recalculation started. It runs in the background; refresh this page to see progress."
+msgstr ""
+
+#: includes/Admin/Actions.php:60
+msgid "WhatsApp settings saved."
+msgstr ""
+
+#: includes/Admin/Actions.php:61
+msgid "Test message sent. Check the recipient phone."
+msgstr ""
+
+#: includes/Admin/Actions.php:62
+msgid "The test message failed. See the delivery log below for the error from WhatsApp."
+msgstr ""
+
+#: includes/Admin/Actions.php:63
+msgid "Add the phone number ID, access token and recipient first."
+msgstr ""
+
+#: includes/Admin/Actions.php:64
+msgid "Insights refreshed."
+msgstr ""
+
+#: includes/Admin/Actions.php:65
+msgid "Insights could not be generated. The error was recorded in WooCommerce › Status › Logs (source: nsol-margin-ledger)."
+msgstr ""
+
+#: includes/Admin/Actions.php:66
+msgid "Insight dismissed."
+msgstr ""
+
+#: includes/Admin/Actions.php:82
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/Admin/Actions.php:434
+msgid "Invalid date range."
+msgstr ""
+
+#: includes/Admin/Actions.php:473
+msgid "Unknown report."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:45
+#: includes/Admin/AdminMenu.php:58
+#: includes/Admin/Pages.php:218
+#: includes/Admin/View.php:106
+msgid "Overview"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:61
+#: includes/Admin/Pages.php:309
+msgid "Profit & Loss"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:62
+#: includes/Admin/Pages.php:392
+msgid "Products"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:63
+#: includes/Admin/Pages.php:477
+msgid "Customers"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:64
+#: includes/Admin/Pages.php:553
+#: includes/Admin/Pages.php:1189
+msgid "Inventory"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:65
+#: includes/Admin/Pages.php:639
+msgid "Sales Analytics"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:66
+#: includes/Admin/Pages.php:706
+msgid "Forecasting"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:67
+#: includes/Admin/Pages.php:760
+msgid "Business Insights"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:68
+#: includes/Admin/Pages.php:807
+msgid "Product Costs"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:69
+#: includes/Admin/Pages.php:862
+#: includes/Admin/Pages.php:898
+#: includes/Admin/Pages.php:936
+msgid "Expenses"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:70
+#: includes/Admin/Pages.php:930
+msgid "Reports"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:71
+#: includes/Admin/Pages.php:968
+msgid "WhatsApp Reports"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:72
+#: includes/Admin/Pages.php:1037
+msgid "Alerts"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:73
+#: includes/Admin/Pages.php:1078
+#: includes/Admin/View.php:106
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:115
+#: includes/Admin/Pages.php:1140
+msgid "How profit is calculated"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:116
+msgid "Net revenue = order totals − refunds, excluding tax (and shipping, if set to pass-through). Discounts are already deducted unless you treat them as an expense."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:117
+msgid "Gross profit = net revenue − cost of goods sold. Net profit = gross profit − shipping costs − payment fees − order-linked expenses − overhead expenses."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:118
+msgid "Margin = profit ÷ net revenue. Only orders in the statuses you count (Settings) are included."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:124
+msgid "Missing costs and currencies"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:125
+msgid "An asterisk (*) means profit is incomplete: some products sold have no cost entered, so profit is overstated. Add costs on the Product Costs page; past orders are recalculated automatically."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:126
+msgid "Orders in a currency other than your store currency are counted separately and never added to totals."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:130
+msgid "Shortcuts"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:131
+msgid "Product costs"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:132
+msgid "Profit settings"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:197
+msgid "Page not found"
+msgstr ""
+
+#. translators: %s page slug
+#: includes/Admin/AdminMenu.php:197
+#, php-format
+msgid "There is no page called \"%s\"."
+msgstr ""
+
+#. translators: %d: orders processed
+#: includes/Admin/Pages.php:82
+#, php-format
+msgid "Historical orders are still being imported (%d processed so far). Totals will grow until it finishes."
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/Admin/Pages.php:92
+#, php-format
+msgid "Profit is incomplete: %d order contains products with no cost entered, so its COGS is understated and profit is overstated."
+msgid_plural "Profit is incomplete: %d orders contain products with no cost entered, so their COGS is understated and profit is overstated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d units
+#. translators: 1: products, 2: units
+#: includes/Admin/Pages.php:96
+#: includes/Admin/Pages.php:396
+#: includes/Admin/Pages.php:555
+msgid "Add missing costs"
+msgstr ""
+
+#. translators: 1: number of orders, 2: currency
+#: includes/Admin/Pages.php:104
+#, php-format
+msgid "%1$d order in another currency is not included in these totals (amounts in different currencies are never added together). Totals are in %2$s."
+msgid_plural "%1$d orders in other currencies are not included in these totals (amounts in different currencies are never added together). Totals are in %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of orders
+#: includes/Admin/Pages.php:115
+#, php-format
+msgid "Payment fees for %d order are estimated from your fee rules because the gateway did not record the actual fee."
+msgid_plural "Payment fees for %d orders are estimated from your fee rules because the gateway did not record the actual fee."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Pages.php:158
+msgid "Enter your product costs"
+msgstr ""
+
+#. translators: 1: products with a cost, 2: all products
+#: includes/Admin/Pages.php:161
+#, php-format
+msgid "%1$d of %2$d products have a cost. Profit is only accurate once every product has one."
+msgstr ""
+
+#: includes/Admin/Pages.php:162
+msgid "Add products in WooCommerce, then enter what each one costs you."
+msgstr ""
+
+#: includes/Admin/Pages.php:164
+msgid "Add costs"
+msgstr ""
+
+#: includes/Admin/Pages.php:168
+msgid "Check how profit is calculated"
+msgstr ""
+
+#: includes/Admin/Pages.php:169
+msgid "Tax, shipping, discounts, refunds and payment fees: confirm the defaults match how you do your books."
+msgstr ""
+
+#: includes/Admin/Pages.php:171
+msgid "Review settings"
+msgstr ""
+
+#: includes/Admin/Pages.php:175
+msgid "Add your running costs"
+msgstr ""
+
+#: includes/Admin/Pages.php:176
+msgid "Rent, ads, software, salaries: add them so net profit reflects what you actually keep."
+msgstr ""
+
+#: includes/Admin/Pages.php:178
+msgid "Add expenses"
+msgstr ""
+
+#: includes/Admin/Pages.php:186
+msgid "Get accurate profit in 3 steps"
+msgstr ""
+
+#. translators: 1: done, 2: total
+#: includes/Admin/Pages.php:187
+#, php-format
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#: includes/Admin/Pages.php:198
+msgid "Hide this checklist"
+msgstr ""
+
+#: includes/Admin/Pages.php:218
+msgid "Revenue, profit and what needs attention in your store."
+msgstr ""
+
+#: includes/Admin/Pages.php:224
+#: includes/Admin/Pages.php:234
+#: includes/Admin/Pages.php:284
+#: includes/Admin/Pages.php:315
+#: includes/Admin/Pages.php:446
+#: includes/Admin/Pages.php:645
+#: includes/Admin/Pages.php:654
+msgid "Net revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:224
+msgid "After refunds and discounts, excluding tax"
+msgstr ""
+
+#: includes/Admin/Pages.php:225
+#: includes/Admin/Pages.php:234
+#: includes/Admin/Pages.php:322
+#: includes/Admin/Pages.php:372
+msgid "Net profit"
+msgstr ""
+
+#: includes/Admin/Pages.php:225
+msgid "After COGS, shipping, fees and expenses"
+msgstr ""
+
+#: includes/Admin/Pages.php:225
+msgid "* Incomplete: some product costs are missing"
+msgstr ""
+
+#: includes/Admin/Pages.php:226
+#: includes/Admin/Pages.php:342
+msgid "Net margin"
+msgstr ""
+
+#: includes/Admin/Pages.php:226
+msgid "Net profit ÷ net revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:227
+#: includes/Admin/Pages.php:521
+#: includes/Admin/Pages.php:646
+msgid "Orders"
+msgstr ""
+
+#: includes/Admin/Pages.php:228
+#: includes/Admin/Pages.php:486
+msgid "Average order value"
+msgstr ""
+
+#: includes/Admin/Pages.php:229
+#: includes/Admin/Pages.php:314
+msgid "Refunds"
+msgstr ""
+
+#: includes/Admin/Pages.php:233
+msgid "Revenue and profit by day"
+msgstr ""
+
+#: includes/Admin/Pages.php:238
+msgid "Most profitable products"
+msgstr ""
+
+#: includes/Admin/Pages.php:238
+#: includes/Admin/Pages.php:811
+msgid "All products"
+msgstr ""
+
+#: includes/Admin/Pages.php:244
+msgid "Gross profit per product: revenue − refunds − cost of goods."
+msgstr ""
+
+#: includes/Admin/Pages.php:247
+msgid "Needs attention"
+msgstr ""
+
+#: includes/Admin/Pages.php:247
+msgid "All insights"
+msgstr ""
+
+#: includes/Admin/Pages.php:253
+msgid "Products out of stock"
+msgstr ""
+
+#: includes/Admin/Pages.php:254
+msgid "Products low on stock"
+msgstr ""
+
+#: includes/Admin/Pages.php:255
+msgid "Orders with missing product costs (all time)"
+msgstr ""
+
+#: includes/Admin/Pages.php:263
+msgid "Latest orders"
+msgstr ""
+
+#: includes/Admin/Pages.php:276
+msgid "(not in totals)"
+msgstr ""
+
+#: includes/Admin/Pages.php:281
+msgid "Order"
+msgstr ""
+
+#: includes/Admin/Pages.php:282
+#: includes/Admin/Pages.php:873
+#: includes/Admin/Pages.php:903
+msgid "Date"
+msgstr ""
+
+#: includes/Admin/Pages.php:283
+#: includes/Admin/Pages.php:451
+#: includes/Admin/Pages.php:1013
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/Pages.php:285
+#: includes/Admin/Pages.php:934
+msgid "Order profit"
+msgstr ""
+
+#: includes/Admin/Pages.php:288
+msgid "No orders in this period."
+msgstr ""
+
+#: includes/Admin/Pages.php:309
+msgid "Where revenue goes, line by line, compared with the previous period of the same length."
+msgstr ""
+
+#: includes/Admin/Pages.php:313
+#: includes/Admin/Pages.php:644
+msgid "Gross revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:316
+msgid "Cost of goods sold"
+msgstr ""
+
+#: includes/Admin/Pages.php:317
+#: includes/Admin/Pages.php:372
+#: includes/Admin/Pages.php:448
+#: includes/Admin/Pages.php:654
+msgid "Gross profit"
+msgstr ""
+
+#: includes/Admin/Pages.php:318
+msgid "Shipping costs"
+msgstr ""
+
+#: includes/Admin/Pages.php:319
+#: includes/Admin/Pages.php:1175
+msgid "Payment fees"
+msgstr ""
+
+#: includes/Admin/Pages.php:320
+msgid "Order-linked expenses"
+msgstr ""
+
+#: includes/Admin/Pages.php:321
+msgid "Overhead expenses"
+msgstr ""
+
+#: includes/Admin/Pages.php:325
+msgid "Discounts (treated as an expense)"
+msgstr ""
+
+#: includes/Admin/Pages.php:328
+msgid "Statement"
+msgstr ""
+
+#: includes/Admin/Pages.php:329
+msgid "Previous period"
+msgstr ""
+
+#: includes/Admin/Pages.php:329
+msgid "Change"
+msgstr ""
+
+#: includes/Admin/Pages.php:329
+msgid "% of net revenue"
+msgstr ""
+
+#. translators: 1: tax amount, 2: discounts, 3: shipping charged
+#: includes/Admin/Pages.php:349
+#, php-format
+msgid "Not shown as revenue: tax collected %1$s (a liability). Discounts given: %2$s (already deducted from gross revenue). Shipping charged to customers: %3$s."
+msgstr ""
+
+#: includes/Admin/Pages.php:355
+msgid "Change how profit is calculated"
+msgstr ""
+
+#: includes/Admin/Pages.php:357
+msgid "* Profit is overstated because some products have no cost entered."
+msgstr ""
+
+#: includes/Admin/Pages.php:362
+msgid "Expenses by category"
+msgstr ""
+
+#: includes/Admin/Pages.php:362
+msgid "Manage expenses"
+msgstr ""
+
+#: includes/Admin/Pages.php:371
+msgid "Daily profit"
+msgstr ""
+
+#: includes/Admin/Pages.php:392
+msgid "Which products make money, and which only make revenue."
+msgstr ""
+
+#. translators: %d units
+#: includes/Admin/Pages.php:396
+#, php-format
+msgid "%d unit sold has no product cost, so profit for those products is overstated (marked *)."
+msgid_plural "%d units sold have no product cost, so profit for those products is overstated (marked *)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Pages.php:400
+msgid "Top revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:401
+msgid "Top profit"
+msgstr ""
+
+#: includes/Admin/Pages.php:402
+msgid "Best margin"
+msgstr ""
+
+#: includes/Admin/Pages.php:403
+msgid "Most units"
+msgstr ""
+
+#: includes/Admin/Pages.php:404
+msgid "Lowest profit"
+msgstr ""
+
+#: includes/Admin/Pages.php:412
+#: includes/Admin/Pages.php:935
+msgid "Product profitability"
+msgstr ""
+
+#: includes/Admin/Pages.php:417
+msgid "Loss"
+msgstr ""
+
+#: includes/Admin/Pages.php:419
+msgid "Cost missing"
+msgstr ""
+
+#: includes/Admin/Pages.php:421
+msgid "Low margin"
+msgstr ""
+
+#: includes/Admin/Pages.php:423
+msgid "Healthy"
+msgstr ""
+
+#. translators: %d refunded units
+#: includes/Admin/Pages.php:433
+#, php-format
+msgid "%d refunded"
+msgstr ""
+
+#: includes/Admin/Pages.php:444
+#: includes/Admin/Pages.php:592
+#: includes/Admin/Pages.php:615
+#: includes/Admin/Pages.php:826
+msgid "Product"
+msgstr ""
+
+#: includes/Admin/Pages.php:445
+msgid "Units sold"
+msgstr ""
+
+#: includes/Admin/Pages.php:447
+msgid "COGS"
+msgstr ""
+
+#: includes/Admin/Pages.php:449
+msgid "Margin"
+msgstr ""
+
+#: includes/Admin/Pages.php:450
+msgid "Stock"
+msgstr ""
+
+#: includes/Admin/Pages.php:454
+msgid "No product sales in this period."
+msgstr ""
+
+#: includes/Admin/Pages.php:456
+msgid "Net revenue = product line revenue after discounts and refunds, excluding tax. Gross profit = net revenue − cost of goods. Shipping, payment fees and expenses are not split across products; see Profit & Loss for those."
+msgstr ""
+
+#: includes/Admin/Pages.php:477
+msgid "Who buys, who comes back, and what each customer is worth."
+msgstr ""
+
+#: includes/Admin/Pages.php:481
+msgid "Customers who ordered"
+msgstr ""
+
+#: includes/Admin/Pages.php:482
+msgid "New customers"
+msgstr ""
+
+#: includes/Admin/Pages.php:483
+msgid "Returning customers"
+msgstr ""
+
+#: includes/Admin/Pages.php:484
+msgid "Revenue from returning customers"
+msgstr ""
+
+#: includes/Admin/Pages.php:485
+msgid "Repeat purchase rate"
+msgstr ""
+
+#: includes/Admin/Pages.php:485
+msgid "Customers in this period with 2+ orders ever"
+msgstr ""
+
+#: includes/Admin/Pages.php:491
+msgid "All"
+msgstr ""
+
+#: includes/Admin/Pages.php:497
+msgid "Customers by lifetime revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:520
+msgid "Customer"
+msgstr ""
+
+#: includes/Admin/Pages.php:522
+msgid "Revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:523
+#: includes/Insights/BusinessInsights.php:73
+msgid "Profit"
+msgstr ""
+
+#: includes/Admin/Pages.php:524
+msgid "Avg order"
+msgstr ""
+
+#: includes/Admin/Pages.php:525
+msgid "Last order"
+msgstr ""
+
+#: includes/Admin/Pages.php:526
+msgid "Est. yearly value"
+msgstr ""
+
+#: includes/Admin/Pages.php:527
+msgid "Segment"
+msgstr ""
+
+#: includes/Admin/Pages.php:530
+msgid "No customers yet."
+msgstr ""
+
+#: includes/Admin/Pages.php:532
+msgid "Lifetime figures cover all counted orders, not just the selected period. Estimated yearly value = average order value × orders per year so far, shown only for customers with 2 or more orders. Guests are identified by a hash of their email; the plugin does not store email addresses."
+msgstr ""
+
+#: includes/Admin/Pages.php:553
+msgid "Stock value, what is running low, and how long it will last."
+msgstr ""
+
+#. translators: 1: products, 2: units
+#: includes/Admin/Pages.php:555
+#, php-format
+msgid "Stock value is understated: %1$d products (%2$d units in stock) have no cost entered and are not valued."
+msgstr ""
+
+#: includes/Admin/Pages.php:560
+msgid "Stock value at cost"
+msgstr ""
+
+#: includes/Admin/Pages.php:561
+msgid "Units in stock"
+msgstr ""
+
+#: includes/Admin/Pages.php:562
+msgid "Stock-tracked products"
+msgstr ""
+
+#: includes/Admin/Pages.php:563
+msgid "Low on stock"
+msgstr ""
+
+#. translators: %d threshold
+#: includes/Admin/Pages.php:563
+#, php-format
+msgid "At or below %d units"
+msgstr ""
+
+#. translators: %d threshold
+#: includes/Admin/Pages.php:564
+#: includes/Admin/Pages.php:602
+msgid "Out of stock"
+msgstr ""
+
+#: includes/Admin/Pages.php:576
+msgid "Low stock"
+msgstr ""
+
+#: includes/Admin/Pages.php:587
+msgid "No recent sales"
+msgstr ""
+
+#: includes/Admin/Pages.php:593
+msgid "In stock"
+msgstr ""
+
+#: includes/Admin/Pages.php:594
+msgid "Sold per day (30d)"
+msgstr ""
+
+#: includes/Admin/Pages.php:595
+msgid "Days left"
+msgstr ""
+
+#: includes/Admin/Pages.php:598
+msgid "Nothing is low on stock."
+msgstr ""
+
+#: includes/Admin/Pages.php:616
+msgid "Units sold (30d)"
+msgstr ""
+
+#: includes/Admin/Pages.php:619
+msgid "Nothing is out of stock."
+msgstr ""
+
+#: includes/Admin/Pages.php:639
+msgid "How, when and through which payment methods you sell."
+msgstr ""
+
+#: includes/Admin/Pages.php:647
+msgid "Items sold"
+msgstr ""
+
+#: includes/Admin/Pages.php:648
+msgid "Discounts given"
+msgstr ""
+
+#: includes/Admin/Pages.php:649
+msgid "Refund rate"
+msgstr ""
+
+#: includes/Admin/Pages.php:649
+msgid "Refunded value ÷ gross revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:653
+msgid "Orders and revenue by day"
+msgstr ""
+
+#: includes/Admin/Pages.php:659
+msgid "By payment method"
+msgstr ""
+
+#: includes/Admin/Pages.php:662
+msgid "None / manual"
+msgstr ""
+
+#: includes/Admin/Pages.php:668
+msgid "By order status"
+msgstr ""
+
+#: includes/Admin/Pages.php:676
+msgid "By day of week"
+msgstr ""
+
+#: includes/Admin/Pages.php:706
+msgid "A simple projection from your recent sales. Treat it as a guide, not a promise."
+msgstr ""
+
+#. translators: 1: days of history, 2: days needed
+#: includes/Admin/Pages.php:709
+#, php-format
+msgid "Not enough history yet: forecasts need %2$d days of sales and the store has %1$d. This page will fill in automatically."
+msgstr ""
+
+#: includes/Admin/Pages.php:714
+msgid "Project the next"
+msgstr ""
+
+#. translators: %d days
+#: includes/Admin/Pages.php:716
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Pages.php:722
+msgid "Projected net revenue"
+msgstr ""
+
+#. translators: 1: low, 2: high
+#: includes/Admin/Pages.php:722
+#, php-format
+msgid "Likely range %1$s – %2$s"
+msgstr ""
+
+#. translators: 1: low, 2: high
+#: includes/Admin/Pages.php:723
+msgid "Projected net profit"
+msgstr ""
+
+#: includes/Admin/Pages.php:724
+msgid "Average per day (last 28 days)"
+msgstr ""
+
+#: includes/Admin/Pages.php:725
+msgid "Trend across the 4 weeks"
+msgstr ""
+
+#: includes/Admin/Pages.php:729
+msgid "Weekly average revenue per day"
+msgstr ""
+
+#. translators: %d week number
+#: includes/Admin/Pages.php:732
+#, php-format
+msgid "Week %d"
+msgstr ""
+
+#. translators: 1: start, 2: end
+#: includes/Admin/Pages.php:735
+#, php-format
+msgid "Method: average daily net revenue and net profit from %1$s to %2$s, multiplied by the number of days ahead. The range uses the slowest and fastest of those four weeks. It does not model seasonality, promotions or stock-outs."
+msgstr ""
+
+#: includes/Admin/Pages.php:760
+msgid "Automatic checks on revenue, margins, refunds, fees and stock. Refreshed daily."
+msgstr ""
+
+#: includes/Admin/Pages.php:763
+msgid "Refresh insights now"
+msgstr ""
+
+#: includes/Admin/Pages.php:768
+msgid "Insights"
+msgstr ""
+
+#: includes/Admin/Pages.php:769
+msgid "All clear. Insights appear here when the daily checks find something worth your attention, such as a sales drop, a loss-making product or rising refunds."
+msgstr ""
+
+#: includes/Admin/Pages.php:769
+msgid "Adjust alert thresholds"
+msgstr ""
+
+#: includes/Admin/Pages.php:780
+msgid "Suggested action:"
+msgstr ""
+
+#: includes/Admin/Pages.php:784
+msgid "Dismiss"
+msgstr ""
+
+#: includes/Admin/Pages.php:807
+msgid "Enter what each product costs you. Profit cannot be calculated without it."
+msgstr ""
+
+#: includes/Admin/Pages.php:810
+msgid "Search products"
+msgstr ""
+
+#: includes/Admin/Pages.php:811
+msgid "Missing cost only"
+msgstr ""
+
+#: includes/Admin/Pages.php:812
+msgid "Filter"
+msgstr ""
+
+#. translators: %d products
+#: includes/Admin/Pages.php:814
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Pages.php:817
+msgid "Every product has a cost. Profit figures are complete."
+msgstr ""
+
+#: includes/Admin/Pages.php:817
+msgid "Show all products"
+msgstr ""
+
+#: includes/Admin/Pages.php:819
+msgid "No products match your search."
+msgstr ""
+
+#: includes/Admin/Pages.php:819
+msgid "Clear search"
+msgstr ""
+
+#: includes/Admin/Pages.php:821
+msgid "No products yet. Add products in WooCommerce, then enter their costs here."
+msgstr ""
+
+#: includes/Admin/Pages.php:821
+msgid "Add a product"
+msgstr ""
+
+#: includes/Admin/Pages.php:826
+msgid "SKU"
+msgstr ""
+
+#: includes/Admin/Pages.php:826
+msgid "Price"
+msgstr ""
+
+#. translators: %s currency
+#: includes/Admin/Pages.php:826
+#, php-format
+msgid "Unit cost (%s)"
+msgstr ""
+
+#. translators: %s currency
+#: includes/Admin/Pages.php:826
+msgid "Margin at this price"
+msgstr ""
+
+#: includes/Admin/Pages.php:831
+msgid "No cost"
+msgstr ""
+
+#: includes/Admin/Pages.php:837
+msgid "A product's first cost applies to all of its past orders. Changing an existing cost applies from today, so past profit is kept. Variations without their own cost use the parent product's cost."
+msgstr ""
+
+#: includes/Admin/Pages.php:838
+msgid "Save costs"
+msgstr ""
+
+#: includes/Admin/Pages.php:862
+msgid "Costs that are not product costs: rent, ads, salaries, software, packaging."
+msgstr ""
+
+#: includes/Admin/Pages.php:865
+msgid "Add an expense"
+msgstr ""
+
+#. translators: %s currency
+#: includes/Admin/Pages.php:867
+#, php-format
+msgid "Amount (%s)"
+msgstr ""
+
+#. translators: %s currency
+#: includes/Admin/Pages.php:868
+#: includes/Admin/Pages.php:903
+msgid "Category"
+msgstr ""
+
+#: includes/Admin/Pages.php:874
+#: includes/Admin/Pages.php:903
+msgid "Description"
+msgstr ""
+
+#: includes/Admin/Pages.php:875
+msgid "Order number (optional)"
+msgstr ""
+
+#: includes/Admin/Pages.php:875
+msgid "Link it to an order to count it in that order's profit (for example, a courier charge). Leave empty for overhead. An order expense is recorded in the order's currency."
+msgstr ""
+
+#: includes/Admin/Pages.php:876
+msgid "Recurring (for your reference; it is not repeated automatically)"
+msgstr ""
+
+#: includes/Admin/Pages.php:877
+msgid "Add expense"
+msgstr ""
+
+#: includes/Admin/Pages.php:881
+msgid "Totals for this period"
+msgstr ""
+
+#. translators: %s total
+#: includes/Admin/Pages.php:893
+#, php-format
+msgid "Total: %s"
+msgstr ""
+
+#: includes/Admin/Pages.php:901
+msgid "No expenses in this period."
+msgstr ""
+
+#: includes/Admin/Pages.php:903
+msgid "Applies to"
+msgstr ""
+
+#: includes/Admin/Pages.php:903
+msgid "Amount"
+msgstr ""
+
+#: includes/Admin/Pages.php:906
+msgid "Recurring"
+msgstr ""
+
+#: includes/Admin/Pages.php:908
+msgid "Overhead"
+msgstr ""
+
+#: includes/Admin/Pages.php:911
+msgid "Delete this expense?"
+msgstr ""
+
+#: includes/Admin/Pages.php:911
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/Pages.php:930
+msgid "Download your data as CSV for spreadsheets or your accountant."
+msgstr ""
+
+#: includes/Admin/Pages.php:933
+msgid "Daily profit & loss"
+msgstr ""
+
+#: includes/Admin/Pages.php:933
+msgid "One row per day: orders, net revenue, gross profit, net profit after overhead."
+msgstr ""
+
+#: includes/Admin/Pages.php:934
+msgid "One row per order with revenue, refunds, COGS, fees, expenses and profit. Includes orders in other currencies (each in its own currency)."
+msgstr ""
+
+#: includes/Admin/Pages.php:935
+msgid "Units, revenue, refunds, COGS, gross profit and margin per product."
+msgstr ""
+
+#: includes/Admin/Pages.php:936
+msgid "Every expense entered for the period."
+msgstr ""
+
+#: includes/Admin/Pages.php:937
+msgid "Customer value"
+msgstr ""
+
+#: includes/Admin/Pages.php:937
+msgid "Lifetime orders, revenue, profit and segment per customer. No names or contact details (all time, not limited to the dates above)."
+msgstr ""
+
+#: includes/Admin/Pages.php:945
+msgid "Download CSV"
+msgstr ""
+
+#: includes/Admin/Pages.php:968
+msgid "Send a daily summary and stock alerts through the official WhatsApp Business Cloud API (Meta)."
+msgstr ""
+
+#: includes/Admin/Pages.php:970
+msgid "Your server is missing OpenSSL AES-256-GCM, so the access token cannot be stored securely. WhatsApp sending is disabled."
+msgstr ""
+
+#: includes/Admin/Pages.php:974
+msgid "Connection"
+msgstr ""
+
+#: includes/Admin/Pages.php:976
+msgid "Phone number ID"
+msgstr ""
+
+#: includes/Admin/Pages.php:977
+msgid "WhatsApp Business account ID"
+msgstr ""
+
+#: includes/Admin/Pages.php:978
+msgid "Permanent access token"
+msgstr ""
+
+#: includes/Admin/Pages.php:978
+msgid "Saved — leave empty to keep it"
+msgstr ""
+
+#: includes/Admin/Pages.php:978
+msgid "Stored encrypted. It is never shown again or sent to the browser."
+msgstr ""
+
+#: includes/Admin/Pages.php:980
+msgid "Remove the saved token"
+msgstr ""
+
+#: includes/Admin/Pages.php:982
+msgid "Send reports to (with country code)"
+msgstr ""
+
+#: includes/Admin/Pages.php:983
+msgid "Daily report time (site timezone)"
+msgstr ""
+
+#: includes/Admin/Pages.php:984
+msgid "Send the daily report"
+msgstr ""
+
+#: includes/Admin/Pages.php:984
+msgid "Low-stock alerts"
+msgstr ""
+
+#: includes/Admin/Pages.php:984
+msgid "Out-of-stock alerts"
+msgstr ""
+
+#: includes/Admin/Pages.php:987
+#: includes/Admin/Pages.php:1093
+#: includes/Admin/Pages.php:1120
+msgid "Save"
+msgstr ""
+
+#: includes/Admin/Pages.php:991
+msgid "Test and requirements"
+msgstr ""
+
+#: includes/Admin/Pages.php:992
+msgid "You need a Meta WhatsApp Business account, a registered phone number, and approved message templates named \"daily_report\", \"test_report\", \"low_stock_alert\" and \"out_of_stock_alert\". Messages are sent only from your server to Meta's Graph API."
+msgstr ""
+
+#: includes/Admin/Pages.php:994
+msgid "Send test message"
+msgstr ""
+
+#: includes/Admin/Pages.php:996
+msgid "Delivery log"
+msgstr ""
+
+#: includes/Admin/Pages.php:1011
+msgid "When"
+msgstr ""
+
+#: includes/Admin/Pages.php:1012
+msgid "Message"
+msgstr ""
+
+#: includes/Admin/Pages.php:1014
+msgid "Error"
+msgstr ""
+
+#: includes/Admin/Pages.php:1017
+msgid "Nothing sent yet."
+msgstr ""
+
+#: includes/Admin/Pages.php:1037
+msgid "Decide when the daily checks should raise an insight."
+msgstr ""
+
+#: includes/Admin/Pages.php:1038
+msgid "Thresholds"
+msgstr ""
+
+#: includes/Admin/Pages.php:1041
+msgid "Revenue drop vs previous period"
+msgstr ""
+
+#: includes/Admin/Pages.php:1042
+msgid "Unusual revenue increase"
+msgstr ""
+
+#: includes/Admin/Pages.php:1043
+msgid "Low product margin below"
+msgstr ""
+
+#: includes/Admin/Pages.php:1044
+#: includes/Admin/Pages.php:1189
+msgid "Low stock at or below"
+msgstr ""
+
+#: includes/Admin/Pages.php:1044
+#: includes/Admin/Pages.php:1189
+msgid "units"
+msgstr ""
+
+#: includes/Admin/Pages.php:1045
+msgid "Refund rate above"
+msgstr ""
+
+#: includes/Admin/Pages.php:1046
+msgid "Returning customers down by"
+msgstr ""
+
+#: includes/Admin/Pages.php:1047
+msgid "Payment fees above (of revenue)"
+msgstr ""
+
+#: includes/Admin/Pages.php:1048
+msgid "Warn when stock runs out within"
+msgstr ""
+
+#: includes/Admin/Pages.php:1048
+msgid "days"
+msgstr ""
+
+#: includes/Admin/Pages.php:1053
+msgid "Save thresholds"
+msgstr ""
+
+#: includes/Admin/Pages.php:1055
+msgid "Results appear on the Business Insights page. WhatsApp stock alerts use these thresholds too when enabled on the WhatsApp page."
+msgstr ""
+
+#: includes/Admin/Pages.php:1072
+msgid "Profit rules"
+msgstr ""
+
+#: includes/Admin/Pages.php:1073
+#: includes/Admin/Pages.php:1087
+msgid "Branding"
+msgstr ""
+
+#: includes/Admin/Pages.php:1074
+#: includes/Admin/Pages.php:1104
+msgid "Data & sync"
+msgstr ""
+
+#: includes/Admin/Pages.php:1089
+msgid "Plugin name"
+msgstr ""
+
+#: includes/Admin/Pages.php:1090
+msgid "Menu name"
+msgstr ""
+
+#: includes/Admin/Pages.php:1091
+msgid "Footer credit"
+msgstr ""
+
+#: includes/Admin/Pages.php:1092
+msgid "Accent colour"
+msgstr ""
+
+#: includes/Admin/Pages.php:1107
+msgid "Orders in the profit ledger"
+msgstr ""
+
+#: includes/Admin/Pages.php:1108
+msgid "Customers analysed"
+msgstr ""
+
+#: includes/Admin/Pages.php:1109
+msgid "Historical import"
+msgstr ""
+
+#. translators: %d orders
+#: includes/Admin/Pages.php:1109
+#, php-format
+msgid "Running — %d orders processed"
+msgstr ""
+
+#. translators: %s date
+#: includes/Admin/Pages.php:1109
+#, php-format
+msgid "Finished %s"
+msgstr ""
+
+#. translators: %s date
+#: includes/Admin/Pages.php:1109
+msgid "Not run yet"
+msgstr ""
+
+#. translators: %s date
+#: includes/Admin/Pages.php:1110
+msgid "Last update"
+msgstr ""
+
+#: includes/Admin/Pages.php:1111
+msgid "Database version"
+msgstr ""
+
+#: includes/Admin/Pages.php:1114
+msgid "Orders are recorded automatically when they are created, paid, changed or refunded. Use recalculation only if numbers look out of date, for example after importing orders directly into the database."
+msgstr ""
+
+#: includes/Admin/Pages.php:1117
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: includes/Admin/Pages.php:1119
+msgid "Delete all data when the plugin is deleted"
+msgstr ""
+
+#: includes/Admin/Pages.php:1119
+msgid "Removes product costs, expenses, reports and settings permanently when you delete the plugin from the Plugins screen. Deactivating never deletes data."
+msgstr ""
+
+#: includes/Admin/Pages.php:1124
+msgid "Recalculate"
+msgstr ""
+
+#: includes/Admin/Pages.php:1126
+msgid "Recalculate every order? It runs in the background and can take a while on large stores."
+msgstr ""
+
+#: includes/Admin/Pages.php:1126
+msgid "Recalculate all orders"
+msgstr ""
+
+#: includes/Admin/Pages.php:1141
+msgid "Changing these rules recalculates every past order in the background."
+msgstr ""
+
+#: includes/Admin/Pages.php:1144
+msgid "When is a sale counted?"
+msgstr ""
+
+#: includes/Admin/Pages.php:1145
+msgid "Order date"
+msgstr ""
+
+#: includes/Admin/Pages.php:1145
+msgid "Counted on the day the order was placed."
+msgstr ""
+
+#: includes/Admin/Pages.php:1145
+msgid "Payment date"
+msgstr ""
+
+#: includes/Admin/Pages.php:1145
+msgid "Counted on the day it was paid (or completed)."
+msgstr ""
+
+#: includes/Admin/Pages.php:1148
+msgid "Order statuses to count"
+msgstr ""
+
+#: includes/Admin/Pages.php:1158
+msgid "Tax"
+msgstr ""
+
+#: includes/Admin/Pages.php:1160
+msgid "Exclude from revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:1160
+msgid "Recommended. Tax is owed to the government, not income."
+msgstr ""
+
+#: includes/Admin/Pages.php:1160
+msgid "Include in revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:1160
+msgid "Only if you are not registered for tax."
+msgstr ""
+
+#: includes/Admin/Pages.php:1163
+msgid "Shipping"
+msgstr ""
+
+#: includes/Admin/Pages.php:1164
+msgid "Shipping charged is revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:1164
+msgid "Shipping you pay is a cost (set it per order with the nsolml_order_shipping_cost filter or as an order expense)."
+msgstr ""
+
+#: includes/Admin/Pages.php:1164
+msgid "Pass-through"
+msgstr ""
+
+#: includes/Admin/Pages.php:1164
+msgid "Shipping charged and shipping costs both left out."
+msgstr ""
+
+#: includes/Admin/Pages.php:1167
+msgid "Discounts"
+msgstr ""
+
+#: includes/Admin/Pages.php:1168
+msgid "Reduce revenue"
+msgstr ""
+
+#: includes/Admin/Pages.php:1168
+msgid "Revenue is what the customer actually paid."
+msgstr ""
+
+#: includes/Admin/Pages.php:1168
+msgid "Marketing expense"
+msgstr ""
+
+#: includes/Admin/Pages.php:1168
+msgid "Revenue at full price; discounts shown as a cost line."
+msgstr ""
+
+#: includes/Admin/Pages.php:1171
+msgid "Refunded products"
+msgstr ""
+
+#: includes/Admin/Pages.php:1172
+msgid "Returned to stock"
+msgstr ""
+
+#: includes/Admin/Pages.php:1172
+msgid "Their cost is removed from COGS."
+msgstr ""
+
+#: includes/Admin/Pages.php:1172
+msgid "Written off"
+msgstr ""
+
+#: includes/Admin/Pages.php:1172
+msgid "Their cost stays in COGS (damaged or not returned)."
+msgstr ""
+
+#: includes/Admin/Pages.php:1176
+msgid "Use gateway fees"
+msgstr ""
+
+#: includes/Admin/Pages.php:1176
+msgid "Actual fee from Stripe or PayPal when recorded, otherwise the estimate below."
+msgstr ""
+
+#: includes/Admin/Pages.php:1176
+msgid "Ignore fees"
+msgstr ""
+
+#: includes/Admin/Pages.php:1178
+msgid "Gateway"
+msgstr ""
+
+#: includes/Admin/Pages.php:1178
+msgid "Fee %"
+msgstr ""
+
+#. translators: %s currency
+#: includes/Admin/Pages.php:1178
+#, php-format
+msgid "Fixed fee (%s)"
+msgstr ""
+
+#: includes/Admin/Pages.php:1181
+msgid "disabled"
+msgstr ""
+
+#: includes/Admin/Pages.php:1185
+msgid "Estimated fees are marked as estimates in reports. Leave empty for gateways with no fee (e.g. cash on delivery)."
+msgstr ""
+
+#: includes/Admin/Pages.php:1191
+msgid "Save settings"
+msgstr ""
+
+#: includes/Admin/ReportData.php:31
+msgid "Today"
+msgstr ""
+
+#: includes/Admin/ReportData.php:32
+msgid "Yesterday"
+msgstr ""
+
+#: includes/Admin/ReportData.php:33
+msgid "Last 7 days"
+msgstr ""
+
+#: includes/Admin/ReportData.php:34
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/Admin/ReportData.php:35
+msgid "This month"
+msgstr ""
+
+#: includes/Admin/ReportData.php:36
+msgid "Last month"
+msgstr ""
+
+#: includes/Admin/ReportData.php:37
+msgid "Last 90 days"
+msgstr ""
+
+#: includes/Admin/ReportData.php:38
+msgid "This year"
+msgstr ""
+
+#: includes/Admin/ReportData.php:39
+msgid "Custom"
+msgstr ""
+
+#. translators: %d product id
+#: includes/Admin/ReportData.php:269
+#, php-format
+msgid "Deleted product #%d"
+msgstr ""
+
+#: includes/Admin/ReportData.php:413
+#: includes/Admin/ReportData.php:417
+msgid "Guest"
+msgstr ""
+
+#: includes/Admin/ReportData.php:413
+msgid "(guest)"
+msgstr ""
+
+#: includes/Admin/View.php:105
+msgid "Quick links"
+msgstr ""
+
+#: includes/Admin/View.php:106
+msgid "Costs"
+msgstr ""
+
+#: includes/Admin/View.php:157
+msgid "Date range"
+msgstr ""
+
+#: includes/Admin/View.php:164
+msgid "Start date"
+msgstr ""
+
+#: includes/Admin/View.php:166
+msgid "End date"
+msgstr ""
+
+#: includes/Admin/View.php:167
+msgid "Apply"
+msgstr ""
+
+#: includes/Admin/View.php:221
+msgid "No data for the previous period"
+msgstr ""
+
+#. translators: %s: percentage change
+#: includes/Admin/View.php:225
+#, php-format
+msgid "%s vs previous period"
+msgstr ""
+
+#: includes/Admin/View.php:331
+#: includes/Admin/View.php:500
+msgid "No data for this period."
+msgstr ""
+
+#: includes/Admin/View.php:404
+msgid "No sales in this period yet. The chart fills in as orders come in."
+msgstr ""
+
+#. translators: 1: series, 2: series, 3: start date, 4: end date
+#: includes/Admin/View.php:429
+#, php-format
+msgid "%1$s and %2$s from %3$s to %4$s"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: current PHP version, 3: required WP version, 4: current WP version
+#: includes/Core/Bootstrap.php:115
+#, php-format
+msgid "NSOL Margin Ledger for WooCommerce requires PHP %1$s+ (you have %2$s) and WordPress %3$s+ (you have %4$s)."
+msgstr ""
+
+#: includes/Core/Capabilities.php:137
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/Core/Capabilities.php:138
+msgid "Permission Denied"
+msgstr ""
+
+#: includes/Core/Hooks.php:494
+msgid "Customer Analytics"
+msgstr ""
+
+#: includes/Customers/CLVCalculator.php:347
+msgid "VIP Customers"
+msgstr ""
+
+#: includes/Customers/CLVCalculator.php:348
+msgid "High-Value Customers"
+msgstr ""
+
+#: includes/Customers/CLVCalculator.php:349
+msgid "Loyal Customers"
+msgstr ""
+
+#: includes/Customers/CLVCalculator.php:350
+msgid "New Customers"
+msgstr ""
+
+#: includes/Customers/CLVCalculator.php:351
+msgid "At-Risk Customers"
+msgstr ""
+
+#: includes/Customers/CLVCalculator.php:352
+msgid "Inactive Customers"
+msgstr ""
+
+#: includes/Customers/CLVCalculator.php:353
+msgid "One-Time Purchasers"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:72
+msgid "Revenue Insights"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:74
+msgid "Product Insights"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:75
+msgid "Customer Insights"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:76
+msgid "Inventory Insights"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:77
+msgid "Operational Insights"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:91
+msgid "Insights about revenue trends, growth, and performance."
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:92
+msgid "Insights about profitability, margins, and cost efficiency."
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:93
+msgid "Insights about product performance, margins, and categorization."
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:94
+msgid "Insights about customer behavior, retention, and lifetime value."
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:95
+msgid "Insights about stock levels, reorder needs, and stockout risks."
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:96
+msgid "Insights about operational efficiency, fees, and expenses."
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:110
+msgid "Critical"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:111
+msgid "Warning"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:112
+msgid "Information"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:142
+msgid "High"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:144
+msgid "Medium-High"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:146
+msgid "Medium"
+msgstr ""
+
+#: includes/Insights/BusinessInsights.php:148
+msgid "Low"
+msgstr ""
+
+#: nsol-margin-ledger-for-woocommerce.php:75
+msgid "NSOL Margin Ledger for WooCommerce requires WooCommerce to be installed and activated."
+msgstr ""

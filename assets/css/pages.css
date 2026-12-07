@@ -1,0 +1,307 @@
+/**
+ * NSOL Margin Ledger for WooCommerce — admin UI.
+ * Everything is scoped to .nsolml-app so it never affects other admin screens.
+ */
+
+.nsolml-app {
+	--nsolml-accent: #3858e9;
+	--nsolml-accent-soft: color-mix(in srgb, var(--nsolml-accent) 10%, #fff);
+	--nsolml-good: #00804a;
+	--nsolml-good-soft: #e6f4ec;
+	--nsolml-bad: #cc1818;
+	--nsolml-bad-soft: #fcecec;
+	--nsolml-warn: #b26200;
+	--nsolml-warn-soft: #fcf3e3;
+	--nsolml-info: #006ba1;
+	--nsolml-info-soft: #e5f3fa;
+	--nsolml-ink: #1e1e1e;
+	--nsolml-ink-2: #3c434a;
+	--nsolml-muted: #6b7280;
+	--nsolml-line: #e4e5e7;
+	--nsolml-line-strong: #d0d3d8;
+	--nsolml-surface: #fff;
+	--nsolml-sunken: #f6f7f7;
+	--nsolml-radius: 10px;
+	--nsolml-radius-sm: 6px;
+	--nsolml-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 1px 3px rgba(16, 24, 40, .06);
+	--nsolml-gap: 16px;
+	max-width: 1480px;
+	margin-right: 20px;
+	color: var(--nsolml-ink);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.nsolml-app *,
+.nsolml-app *::before,
+.nsolml-app *::after { box-sizing: border-box; }
+
+.nsolml-app a { color: var(--nsolml-accent); }
+.nsolml-app a:hover { color: color-mix(in srgb, var(--nsolml-accent) 80%, #000); }
+.nsolml-app :focus-visible { outline: 2px solid var(--nsolml-accent); outline-offset: 2px; border-radius: 3px; }
+.nsolml-app .nsolml-icon { flex: none; display: inline-block; vertical-align: middle; }
+
+/* ---- App bar --------------------------------------------------------- */
+.nsolml-app .nsolml-appbar {
+	display: flex; align-items: center; justify-content: space-between; gap: 12px;
+	margin: 0 0 18px; padding: 10px 16px;
+	background: var(--nsolml-surface); border: 1px solid var(--nsolml-line); border-radius: var(--nsolml-radius);
+	box-shadow: var(--nsolml-shadow);
+}
+.nsolml-app .nsolml-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; }
+.nsolml-app .nsolml-brand .nsolml-icon {
+	width: 28px; height: 28px; padding: 5px; border-radius: 7px;
+	background: var(--nsolml-accent); color: #fff;
+}
+.nsolml-app .nsolml-appbar-links { display: flex; gap: 4px; }
+.nsolml-app .nsolml-appbar-links a {
+	padding: 6px 10px; border-radius: var(--nsolml-radius-sm); text-decoration: none; color: var(--nsolml-ink-2); font-weight: 500;
+}
+.nsolml-app .nsolml-appbar-links a:hover { background: var(--nsolml-sunken); color: var(--nsolml-ink); }
+
+/* ---- Page header ----------------------------------------------------- */
+.nsolml-app .nsolml-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-end; justify-content: space-between; margin: 0 0 18px; }
+.nsolml-app .nsolml-title { font-size: 24px; font-weight: 600; line-height: 1.25; margin: 0; padding: 0; color: var(--nsolml-ink); }
+.nsolml-app .nsolml-sub { margin: 4px 0 0; color: var(--nsolml-muted); font-size: 14px; }
+.nsolml-app .nsolml-head-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.nsolml-app .wp-header-end { margin: 0; border: 0; height: 0; visibility: hidden; }
+.nsolml-app .nsolml-foot { color: var(--nsolml-muted); font-size: 12px; margin: 28px 0 0; }
+
+/* ---- Date range ------------------------------------------------------ */
+.nsolml-app .nsolml-range {
+	display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+	padding: 4px 4px 4px 10px; background: var(--nsolml-surface); border: 1px solid var(--nsolml-line-strong); border-radius: 8px;
+}
+.nsolml-app .nsolml-range-icon { color: var(--nsolml-muted); display: inline-flex; }
+.nsolml-app .nsolml-range select { border: 0; box-shadow: none; min-height: 30px; font-weight: 500; padding-right: 24px; background-color: transparent; }
+.nsolml-app .nsolml-range select:focus { box-shadow: none; }
+.nsolml-app .nsolml-range input[type=date] { min-height: 30px; }
+.nsolml-app .nsolml-custom { display: inline-flex; gap: 6px; align-items: center; }
+.nsolml-app .nsolml-custom[hidden] { display: none; }
+.nsolml-app .nsolml-range-label { color: var(--nsolml-muted); font-size: 12px; padding: 0 8px; border-left: 1px solid var(--nsolml-line); }
+
+/* ---- Banners --------------------------------------------------------- */
+.nsolml-app .nsolml-banner {
+	display: flex; gap: 10px; align-items: flex-start;
+	padding: 12px 14px; margin: 0 0 12px; border-radius: var(--nsolml-radius-sm);
+	background: var(--nsolml-info-soft); color: #0b3e5a; border: 1px solid color-mix(in srgb, var(--nsolml-info) 25%, #fff);
+}
+.nsolml-app .nsolml-banner .nsolml-icon { color: var(--nsolml-info); margin-top: 1px; }
+.nsolml-app .nsolml-banner--warning { background: var(--nsolml-warn-soft); color: #5c3300; border-color: color-mix(in srgb, var(--nsolml-warn) 25%, #fff); }
+.nsolml-app .nsolml-banner--warning .nsolml-icon { color: var(--nsolml-warn); }
+.nsolml-app .nsolml-banner--error { background: var(--nsolml-bad-soft); color: #6b0d0d; border-color: color-mix(in srgb, var(--nsolml-bad) 25%, #fff); }
+.nsolml-app .nsolml-banner--error .nsolml-icon { color: var(--nsolml-bad); }
+.nsolml-app .nsolml-banner--success { background: var(--nsolml-good-soft); color: #00402a; }
+.nsolml-app .nsolml-banner a { font-weight: 600; color: inherit; white-space: nowrap; }
+
+/* ---- KPI cards ------------------------------------------------------- */
+.nsolml-app .nsolml-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--nsolml-gap); margin: 0 0 var(--nsolml-gap); }
+.nsolml-app .nsolml-kpi {
+	position: relative; display: flex; flex-direction: column; gap: 4px;
+	background: var(--nsolml-surface); border: 1px solid var(--nsolml-line); border-radius: var(--nsolml-radius);
+	padding: 16px 18px; box-shadow: var(--nsolml-shadow); overflow: hidden;
+}
+.nsolml-app .nsolml-kpi-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.nsolml-app .nsolml-kpi-label { font-size: 13px; color: var(--nsolml-muted); font-weight: 500; }
+.nsolml-app .nsolml-kpi-icon { display: inline-flex; padding: 6px; border-radius: 8px; background: var(--nsolml-accent-soft); color: var(--nsolml-accent); }
+.nsolml-app .nsolml-kpi-icon .nsolml-icon { width: 18px; height: 18px; }
+.nsolml-app .nsolml-kpi--good .nsolml-kpi-icon { background: var(--nsolml-good-soft); color: var(--nsolml-good); }
+.nsolml-app .nsolml-kpi--bad .nsolml-kpi-icon { background: var(--nsolml-bad-soft); color: var(--nsolml-bad); }
+.nsolml-app .nsolml-kpi--warn .nsolml-kpi-icon { background: var(--nsolml-warn-soft); color: var(--nsolml-warn); }
+.nsolml-app .nsolml-kpi-value { font-size: 26px; font-weight: 600; letter-spacing: -.01em; line-height: 1.2; font-variant-numeric: tabular-nums; word-break: break-word; }
+.nsolml-app .nsolml-kpi--bad .nsolml-kpi-value { color: var(--nsolml-bad); }
+.nsolml-app .nsolml-kpi-change { font-size: 12px; color: var(--nsolml-muted); }
+.nsolml-app .nsolml-delta { display: inline-block; padding: 1px 7px; border-radius: 999px; font-weight: 600; }
+.nsolml-app .nsolml-delta.is-up { background: var(--nsolml-good-soft); color: var(--nsolml-good); }
+.nsolml-app .nsolml-delta.is-down { background: var(--nsolml-bad-soft); color: var(--nsolml-bad); }
+.nsolml-app .nsolml-kpi-note { font-size: 12px; color: var(--nsolml-muted); margin-top: 2px; }
+.nsolml-app .nsolml-spark { width: 100%; height: 30px; margin-top: 6px; display: block; }
+.nsolml-app .nsolml-spark polyline { fill: none; stroke: var(--nsolml-accent); stroke-width: 1.6; vector-effect: non-scaling-stroke; stroke-linejoin: round; opacity: .8; }
+.nsolml-app .nsolml-kpi--good .nsolml-spark polyline { stroke: var(--nsolml-good); }
+.nsolml-app .nsolml-kpi--bad .nsolml-spark polyline { stroke: var(--nsolml-bad); }
+.nsolml-app .nsolml-kpi--warn .nsolml-spark polyline { stroke: var(--nsolml-warn); }
+
+/* ---- Cards and grids ------------------------------------------------- */
+.nsolml-app .nsolml-card { background: var(--nsolml-surface); border: 1px solid var(--nsolml-line); border-radius: var(--nsolml-radius); margin: 0 0 var(--nsolml-gap); min-width: 0; box-shadow: var(--nsolml-shadow); }
+.nsolml-app .nsolml-card-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--nsolml-line); }
+.nsolml-app .nsolml-card-head h2 { font-size: 15px; font-weight: 600; margin: 0; color: var(--nsolml-ink); }
+.nsolml-app .nsolml-card-head a { font-weight: 500; text-decoration: none; }
+.nsolml-app .nsolml-card-body { padding: 16px 18px; }
+.nsolml-app .nsolml-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--nsolml-gap); }
+.nsolml-app .nsolml-grid-2 > .nsolml-card, .nsolml-app .nsolml-grid-3 > .nsolml-card { margin-bottom: 0; }
+.nsolml-app .nsolml-grid-2, .nsolml-app .nsolml-grid-3 { margin-bottom: var(--nsolml-gap); }
+.nsolml-app .nsolml-grid-2--wide-right { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+.nsolml-app .nsolml-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--nsolml-gap); }
+
+/* ---- Setup checklist ------------------------------------------------- */
+.nsolml-app .nsolml-setup { border-color: color-mix(in srgb, var(--nsolml-accent) 30%, #fff); }
+.nsolml-app .nsolml-setup-progress { color: var(--nsolml-muted); font-weight: 500; }
+.nsolml-app .nsolml-progress { height: 4px; background: var(--nsolml-sunken); }
+.nsolml-app .nsolml-progress span { display: block; height: 100%; background: var(--nsolml-accent); transition: width .3s ease; }
+.nsolml-app .nsolml-steps { list-style: none; margin: 0; padding: 4px 18px; }
+.nsolml-app .nsolml-steps li { display: flex; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--nsolml-line); margin: 0; }
+.nsolml-app .nsolml-steps li:last-child { border-bottom: 0; }
+.nsolml-app .nsolml-steps li > div { flex: 1; }
+.nsolml-app .nsolml-steps li .nsolml-icon { width: 22px; height: 22px; color: var(--nsolml-line-strong); }
+.nsolml-app .nsolml-steps li.is-done .nsolml-icon { color: var(--nsolml-good); }
+.nsolml-app .nsolml-steps li.is-done strong { color: var(--nsolml-muted); text-decoration: line-through; }
+.nsolml-app .nsolml-steps p { margin: 2px 0 0; color: var(--nsolml-muted); }
+.nsolml-app .nsolml-setup-foot { padding: 0 18px 12px; text-align: right; }
+
+/* ---- Tables ---------------------------------------------------------- */
+.nsolml-app .nsolml-table-scroll { overflow-x: auto; margin: 0 -18px; }
+.nsolml-app .nsolml-card-body > .nsolml-table-scroll:first-child { margin-top: -16px; }
+.nsolml-app .nsolml-card-body > .nsolml-table-scroll:last-child { margin-bottom: -16px; }
+.nsolml-app .nsolml-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.nsolml-app .nsolml-table th {
+	text-align: left; font-weight: 600; font-size: 12px; color: var(--nsolml-muted);
+	background: var(--nsolml-sunken); padding: 10px 18px; border-bottom: 1px solid var(--nsolml-line); white-space: nowrap;
+	position: sticky; top: 0;
+}
+.nsolml-app .nsolml-table td { padding: 11px 18px; border-bottom: 1px solid var(--nsolml-line); vertical-align: middle; }
+.nsolml-app .nsolml-table tbody tr:last-child td { border-bottom: 0; }
+.nsolml-app .nsolml-table tbody tr:hover td { background: #fafbfc; }
+.nsolml-app .nsolml-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nsolml-app .nsolml-sort { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+.nsolml-app .nsolml-sort:focus-visible { outline: 2px solid var(--nsolml-accent); }
+.nsolml-app .nsolml-sort::after { content: "↕"; opacity: .35; font-size: 11px; }
+.nsolml-app th[aria-sort="ascending"] .nsolml-sort::after { content: "↑"; opacity: 1; }
+.nsolml-app th[aria-sort="descending"] .nsolml-sort::after { content: "↓"; opacity: 1; }
+.nsolml-app th[aria-sort="ascending"], .nsolml-app th[aria-sort="descending"] { color: var(--nsolml-ink); }
+.nsolml-app .nsolml-pl tbody th { font-weight: 400; color: var(--nsolml-ink); background: none; text-align: left; font-size: 13px; position: static; padding: 9px 18px; border-bottom: 1px solid var(--nsolml-line); white-space: normal; }
+.nsolml-app .nsolml-pl td { padding-top: 9px; padding-bottom: 9px; }
+.nsolml-app .nsolml-table--plain td:first-child { color: var(--nsolml-muted); width: 40%; }
+.nsolml-app .nsolml-pl tr.is-total th, .nsolml-app .nsolml-pl tr.is-total td { font-weight: 600; background: var(--nsolml-sunken); }
+.nsolml-app .nsolml-pl tr.is-final th, .nsolml-app .nsolml-pl tr.is-final td { border-top: 2px solid var(--nsolml-ink); }
+.nsolml-app .nsolml-pl .is-indent th { padding-left: 34px; color: var(--nsolml-ink-2); }
+.nsolml-app .nsolml-muted { color: var(--nsolml-muted); }
+.nsolml-app .nsolml-help { color: var(--nsolml-muted); font-size: 12px; display: block; margin: 12px 0 0; }
+.nsolml-app .nsolml-card-body > .nsolml-table-scroll + .nsolml-help { margin-top: 14px; }
+.nsolml-app .nsolml-total-line { font-weight: 600; margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--nsolml-line); }
+
+/* ---- Empty state ----------------------------------------------------- */
+.nsolml-app .nsolml-empty { text-align: center; padding: 28px 16px; color: var(--nsolml-muted); }
+.nsolml-app .nsolml-empty .nsolml-icon { width: 36px; height: 36px; color: var(--nsolml-line-strong); margin-bottom: 6px; }
+.nsolml-app .nsolml-empty p { margin: 0 auto 12px; max-width: 46ch; font-size: 13px; }
+.nsolml-app .nsolml-table-scroll .nsolml-empty { padding: 28px 16px; }
+
+/* ---- Badges ---------------------------------------------------------- */
+.nsolml-app .nsolml-badge { display: inline-block; font-size: 11px; line-height: 1; padding: 4px 8px; border-radius: 999px; background: var(--nsolml-sunken); color: var(--nsolml-ink-2); font-weight: 600; white-space: nowrap; }
+.nsolml-app .nsolml-badge--good { background: var(--nsolml-good-soft); color: var(--nsolml-good); }
+.nsolml-app .nsolml-badge--bad { background: var(--nsolml-bad-soft); color: var(--nsolml-bad); }
+.nsolml-app .nsolml-badge--warn { background: var(--nsolml-warn-soft); color: var(--nsolml-warn); }
+.nsolml-app .nsolml-badge--info { background: var(--nsolml-info-soft); color: var(--nsolml-info); }
+
+/* ---- Chart ----------------------------------------------------------- */
+.nsolml-app .nsolml-chart { margin: 0; position: relative; }
+.nsolml-app .nsolml-chart svg { width: 100%; height: 280px; display: block; overflow: visible; }
+.nsolml-app .nsolml-grid { stroke: #eef0f2; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.nsolml-app .nsolml-zero { stroke: var(--nsolml-line-strong); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.nsolml-app .nsolml-axis { fill: var(--nsolml-muted); font-size: 11px; }
+.nsolml-app .nsolml-bar { fill: color-mix(in srgb, var(--nsolml-accent) 75%, #fff); }
+.nsolml-app .nsolml-bar.is-neg { fill: color-mix(in srgb, var(--nsolml-bad) 60%, #fff); }
+.nsolml-app .nsolml-area { fill: color-mix(in srgb, var(--nsolml-accent) 18%, #fff); stroke: color-mix(in srgb, var(--nsolml-accent) 70%, #fff); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.nsolml-app .nsolml-line { fill: none; stroke: var(--nsolml-good); stroke-width: 2.5; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.nsolml-app .nsolml-cursor { stroke: var(--nsolml-ink-2); stroke-width: 1; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+.nsolml-app .nsolml-tip {
+	position: absolute; top: 8px; z-index: 2; min-width: 170px; pointer-events: none;
+	background: var(--nsolml-ink); color: #fff; padding: 8px 10px; border-radius: var(--nsolml-radius-sm); font-size: 12px;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, .2);
+}
+.nsolml-app .nsolml-tip strong { display: block; margin-bottom: 4px; }
+.nsolml-app .nsolml-tip-row { display: block; font-variant-numeric: tabular-nums; }
+.nsolml-app .nsolml-tip-row::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
+.nsolml-app .nsolml-tip-row--1::before { background: color-mix(in srgb, var(--nsolml-accent) 75%, #fff); }
+.nsolml-app .nsolml-tip-row--2::before { background: var(--nsolml-good); height: 3px; vertical-align: 2px; }
+.nsolml-app figcaption { font-size: 12px; color: var(--nsolml-muted); margin-top: 8px; display: flex; align-items: center; flex-wrap: wrap; }
+.nsolml-app .nsolml-key { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 6px 0 14px; }
+.nsolml-app .nsolml-key--bar { background: color-mix(in srgb, var(--nsolml-accent) 75%, #fff); margin-left: 0; }
+.nsolml-app .nsolml-key--line { background: var(--nsolml-good); height: 3px; }
+
+/* ---- Horizontal bars ------------------------------------------------- */
+.nsolml-app .nsolml-bars { margin: 0; padding: 0; list-style: none; }
+.nsolml-app .nsolml-bars li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin: 0 0 12px; }
+.nsolml-app .nsolml-bars li:last-child { margin-bottom: 0; }
+.nsolml-app .nsolml-bars-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--nsolml-ink-2); }
+.nsolml-app .nsolml-bars-value { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
+.nsolml-app .nsolml-bars-track { grid-column: 1 / -1; background: var(--nsolml-sunken); border-radius: 999px; height: 8px; overflow: hidden; }
+.nsolml-app .nsolml-bars-fill { display: block; height: 100%; border-radius: 999px; background: var(--nsolml-accent); }
+.nsolml-app .nsolml-bars-fill.is-neg { background: var(--nsolml-bad); }
+
+/* ---- Tabs ------------------------------------------------------------ */
+.nsolml-app .nsolml-tabs-nav { display: flex; flex-wrap: wrap; gap: 2px; margin: 0 0 var(--nsolml-gap); border-bottom: 1px solid var(--nsolml-line); }
+.nsolml-app .nsolml-tabs-nav a { padding: 10px 14px; text-decoration: none; color: var(--nsolml-ink-2); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 500; }
+.nsolml-app .nsolml-tabs-nav a:hover { color: var(--nsolml-ink); }
+.nsolml-app .nsolml-tabs-nav a.is-active { border-bottom-color: var(--nsolml-accent); color: var(--nsolml-accent); }
+.nsolml-app .nsolml-count { display: inline-block; margin-left: 4px; padding: 0 6px; border-radius: 999px; background: var(--nsolml-sunken); color: var(--nsolml-muted); font-size: 11px; font-weight: 600; }
+
+/* ---- Attention list / insights -------------------------------------- */
+.nsolml-app .nsolml-attn { margin: 0 0 6px; padding: 0; list-style: none; }
+.nsolml-app .nsolml-attn li { display: flex; align-items: center; gap: 10px; margin: 0; padding: 9px 0; border-bottom: 1px solid var(--nsolml-line); }
+.nsolml-app .nsolml-attn li:last-child { border-bottom: 0; }
+.nsolml-app .nsolml-attn .nsolml-badge { min-width: 30px; text-align: center; }
+.nsolml-app .nsolml-insight-mini { padding: 9px 0; border-top: 1px solid var(--nsolml-line); }
+.nsolml-app .nsolml-insight { border-left: 4px solid var(--nsolml-info); }
+.nsolml-app .nsolml-insight--bad { border-left-color: var(--nsolml-bad); }
+.nsolml-app .nsolml-insight--warn { border-left-color: var(--nsolml-warn); }
+.nsolml-app .nsolml-insight--good { border-left-color: var(--nsolml-good); }
+.nsolml-app .nsolml-insight-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.nsolml-app .nsolml-insight h3 { margin: 10px 0 4px; font-size: 15px; }
+.nsolml-app .nsolml-insight p { margin: 6px 0; }
+
+/* ---- Forms ----------------------------------------------------------- */
+.nsolml-app .nsolml-inline-form { display: inline-block; margin: 0; }
+.nsolml-app .nsolml-head-actions .nsolml-inline-form { margin: 0; }
+.nsolml-app .nsolml-toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 0 0 var(--nsolml-gap); }
+.nsolml-app .nsolml-toolbar input[type=search] { min-width: 240px; }
+.nsolml-app .nsolml-form p { margin: 0 0 14px; }
+.nsolml-app .nsolml-form label { display: block; font-weight: 600; color: var(--nsolml-ink); }
+.nsolml-app .nsolml-form input[type=text], .nsolml-app .nsolml-form input[type=number], .nsolml-app .nsolml-form input[type=date],
+.nsolml-app .nsolml-form input[type=password], .nsolml-app .nsolml-form input[type=tel], .nsolml-app .nsolml-form input[type=time],
+.nsolml-app .nsolml-form select { display: block; width: 100%; max-width: 440px; margin-top: 6px; font-weight: 400; min-height: 36px; }
+.nsolml-app .nsolml-form input[type=color] { display: block; margin-top: 6px; width: 64px; height: 36px; padding: 2px; }
+.nsolml-app .nsolml-form .nsolml-check, .nsolml-app .nsolml-form .nsolml-radio { font-weight: 400; }
+.nsolml-app .nsolml-form .nsolml-help { font-weight: 400; }
+.nsolml-app .nsolml-form--grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0 28px; }
+.nsolml-app .nsolml-form--grid > .button, .nsolml-app .nsolml-form--grid > p.submit, .nsolml-app .nsolml-form--grid > input[type=submit] { grid-column: 1 / -1; justify-self: start; }
+.nsolml-app .nsolml-unit-input { display: flex; align-items: center; gap: 8px; font-weight: 400; margin-top: 6px; }
+.nsolml-app .nsolml-unit-input input { max-width: 120px !important; margin-top: 0 !important; }
+.nsolml-app .nsolml-settings-form fieldset { border: 0; border-top: 1px solid var(--nsolml-line); padding: 18px 0 8px; margin: 0; display: grid; grid-template-columns: 220px 1fr; gap: 4px 24px; }
+.nsolml-app .nsolml-settings-form fieldset > * { grid-column: 2; }
+.nsolml-app .nsolml-settings-form legend { float: left; grid-column: 1; font-weight: 600; font-size: 14px; padding: 0; margin: 0; width: 220px; }
+.nsolml-app .nsolml-radio { display: block; margin: 0 0 10px; padding: 10px 12px; border: 1px solid var(--nsolml-line); border-radius: var(--nsolml-radius-sm); cursor: pointer; }
+.nsolml-app .nsolml-radio:has(input:checked) { border-color: var(--nsolml-accent); background: var(--nsolml-accent-soft); }
+.nsolml-app .nsolml-radio .nsolml-muted { display: block; margin: 2px 0 0 24px; }
+.nsolml-app .nsolml-check--inline { display: inline-flex !important; align-items: center; gap: 4px; margin: 4px 18px 6px 0; }
+.nsolml-app .nsolml-fee-table { margin-top: 6px; border-collapse: collapse; }
+.nsolml-app .nsolml-fee-table th, .nsolml-app .nsolml-fee-table td { text-align: left; padding: 6px 14px 6px 0; }
+.nsolml-app .nsolml-fee-table th { font-size: 12px; color: var(--nsolml-muted); font-weight: 600; }
+.nsolml-app .nsolml-fee-table input { width: 110px; }
+.nsolml-app .nsolml-cost-input { width: 120px; text-align: right; }
+.nsolml-app .nsolml-cost-input.is-changed { border-color: var(--nsolml-accent); box-shadow: 0 0 0 1px var(--nsolml-accent); background: var(--nsolml-accent-soft); }
+.nsolml-app .nsolml-danger { color: var(--nsolml-bad) !important; }
+.nsolml-app .button.is-busy, .nsolml-app button.is-busy { opacity: .6; cursor: progress; }
+.nsolml-app .nsolml-report-card .nsolml-card-body { display: flex; flex-direction: column; height: calc(100% - 50px); }
+.nsolml-app .nsolml-report-card form { margin-top: auto; }
+
+/* ---- Responsive ------------------------------------------------------ */
+@media (max-width: 1200px) {
+	.nsolml-app .nsolml-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 960px) {
+	.nsolml-app .nsolml-grid-2, .nsolml-app .nsolml-grid-2--wide-right, .nsolml-app .nsolml-grid-3 { grid-template-columns: 1fr; }
+	.nsolml-app .nsolml-settings-form fieldset { grid-template-columns: 1fr; }
+	.nsolml-app .nsolml-settings-form fieldset > *, .nsolml-app .nsolml-settings-form legend { grid-column: 1; float: none; width: auto; margin-bottom: 8px; }
+}
+@media (max-width: 782px) {
+	.nsolml-app { margin-right: 10px; }
+	.nsolml-app .nsolml-appbar-links { display: none; }
+	.nsolml-app .nsolml-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+	.nsolml-app .nsolml-kpi { padding: 12px; }
+	.nsolml-app .nsolml-kpi-value { font-size: 20px; }
+	.nsolml-app .nsolml-chart svg { height: 220px; }
+	.nsolml-app .nsolml-range-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.nsolml-app * { transition: none !important; }
+}
